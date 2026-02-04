@@ -190,10 +190,6 @@ SAM2's video predictor is designed to track objects across frames with temporal 
 3. **Evaluation Metric**: IoU provides clear quantitative assessment of detection quality
 4. **Scalability**: The pipeline easily processes multiple products with minimal configuration
 
-## 📝 Documentation
-
-For detailed technical documentation, implementation explanations, and code walkthrough, please refer to:
-- **[ParallelDots_Assignment_Solution.pdf](./ParallelDots_Assignment_Solution.pdf)** - Comprehensive technical documentation
 
 ## 🤝 Assignment Requirements Checklist
 
