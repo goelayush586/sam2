@@ -1,0 +1,25 @@
+ParallelDots Assignment - SAM2 Results Summary
+======================================================================
+
+Total predictions: 500
+Successful tracking: 294 (58.8%)
+Processing time: 1149.6 seconds
+
+IoU Statistics (successful tracking):
+  Mean: 0.5081
+  Median: 0.5784
+  Std Dev: 0.3755
+  Min: 0.0000
+  Max: 0.9779
+
+Mean IoU per Product:
+  rice_tuscan         : 0.7074 (n=30)
+  can_tomatosoup      : 0.6080 (n=18)
+  hc_potroastsoup     : 0.6073 (n=47)
+  juicebox            : 0.5593 (n=22)
+  carton_oj           : 0.5391 (n=35)
+  can_chowder         : 0.5091 (n=23)
+  diet_coke           : 0.5078 (n=31)
+  carton_soymilk      : 0.4220 (n=43)
+  ricepilaf           : 0.3014 (n=11)
+  can_soymilk         : 0.2529 (n=34)
